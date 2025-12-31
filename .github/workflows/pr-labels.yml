@@ -1,0 +1,13 @@
+name: PR Labels
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize]
+
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Apply labels
+        run: echo "Apply labels based on PR content"
